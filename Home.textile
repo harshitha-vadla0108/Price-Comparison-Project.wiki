@@ -1,0 +1,38 @@
+
+Welcome to the Price-Comparison-Project wiki!
+
+This web-based application allows users to compare prices of products across multiple Indian e-commerce platforms like Amazon, Flipkart, Meesho, Myntra, and eBay. It helps users identify the lowest prices, best discounts, and product ratings quickly through a clean and responsive interface.
+
+📌 Project Features
+
+    Simulated real-time product listings
+
+    Dynamic comparison of prices and discounts
+
+    Product ratings and reviews displayed side-by-side
+
+    Responsive UI compatible with all devices
+
+    Retry mechanism for failed price loads
+
+    Category-based browsing (e.g., electronics, fashion)
+
+🚀 Technologies Used
+
+    Frontend: HTML, CSS, JavaScript, Bootstrap
+
+    Data Handling: JavaScript (with simulated API data)
+
+    Version Control: Git & GitHub
+
+    Deployment: GitHub Pages / Netlify
+
+📈 Future Enhancements
+
+    Live price fetching via APIs or web scraping
+
+    User authentication and wishlist
+
+    Price tracking with notifications
+
+    Real-time review integration
